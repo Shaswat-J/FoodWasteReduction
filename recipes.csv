@@ -1,0 +1,88 @@
+title,main_ingredients,optional_ingredients,steps,diet,time_minutes
+Masala Omelette,"egg","onion,tomato,salt,oil","Beat eggs, saute veg, cook.",veg-egg,10
+Scrambled Eggs,"egg","butter,salt,pepper","Whisk eggs; cook gently.",veg-egg,8
+Boiled Egg,"egg","","Boil eggs in water for 8-10 minutes.",veg-egg,10
+Fried Egg,"egg","salt,oil,pepper","Fry egg on pan.",veg-egg,5
+Egg Curry,"egg,onion,tomato","garlic,ginger,spices,oil,salt","Boil eggs; make curry.",veg-egg,25
+Plain Rice,"rice","","Boil rice in water until soft.",veg,15
+Steamed Vegetables,"carrot,beans","salt,butter","Steam vegetables until tender.",veg,10
+Masala Tea,"tea leaves,milk","sugar,ginger,cardamom","Boil and strain.",veg,5
+Green Tea,"green tea leaves,water","lemon,honey","Steep and serve.",veg,5
+Lemon Water,"lemon,water","sugar,salt","Mix all; serve chilled.",veg,3
+Lassi (Sweet),"yogurt","sugar,milk,cardamom","Blend and chill.",veg,5
+Lassi (Salted),"yogurt","salt,cumin,water","Blend and serve chilled.",veg,5
+Cold Coffee,"milk,coffee","sugar,ice,ice cream","Blend and serve.",veg,5
+Mango Shake,"mango,milk","sugar,ice cream,cardamom","Blend until smooth.",veg,5
+Banana Shake,"banana,milk","sugar,honey,ice cream","Blend and serve.",veg,5
+Chocolate Shake,"milk,cocoa powder","sugar,chocolate syrup","Blend all ingredients.",veg,5
+Strawberry Shake,"strawberry,milk","sugar,ice cream","Blend until smooth.",veg,5
+Fruit Smoothie,"banana,yogurt","milk,honey","Blend all ingredients.",veg,5
+Lemonade,"lemon,water","sugar,salt,mint","Mix and chill.",veg,5
+Iced Tea,"tea,ice cubes","lemon,sugar","Brew and cool.",veg,5
+Vegetable Soup,"carrot,peas,onion","garlic,pepper,salt,water","Boil and season.",veg,25
+Tomato Soup,"tomato","onion,garlic,butter,salt","Cook and blend tomatoes.",veg,20
+Corn Soup,"sweet corn","milk,pepper,salt,butter","Boil corn and blend.",veg,15
+Poha,"poha","onion,peanut,green chili,curry leaves,oil,salt","Rinse poha; temper; mix.",veg,12
+Upma,"semolina","onion,carrot,peas,curry leaves,oil,salt","Roast semolina; cook with veg.",veg,15
+Idli,"rice,urad dal","salt","Ferment and steam batter.",veg,20
+Dosa,"rice,urad dal","salt,oil","Ferment batter; cook dosa.",veg,30
+Masala Dosa,"rice,urad dal,potato","onion,spices,oil,salt","Make dosa; fill with masala.",veg,35
+Uttapam,"rice,urad dal","onion,tomato,green chili,salt","Cook thick pancake with toppings.",veg,25
+Pesarattu,"green gram,rice","onion,green chili,salt","Grind batter; cook dosa.",veg,20
+Appam,"rice,coconut milk","sugar,salt,yeast","Ferment batter; cook appam.",veg,20
+Puttu,"rice flour,coconut","salt,water","Steam layers alternately.",veg,15
+Vada,"urad dal","onion,spices,oil,salt","Grind batter; deep fry.",veg,25
+Sambar,"toor dal,tamarind","onion,tomato,spices,curry leaves","Boil dal; make tangy broth.",veg,30
+Rasam,"tamarind,tomato","garlic,spices,mustard,oil,salt","Boil and temper.",veg,15
+Coconut Chutney,"coconut","green chili,ginger,salt","Grind ingredients.",veg,5
+Pav Bhaji,"potato,peas,carrot,cauliflower","onion,tomato,butter,spices,salt","Mash and cook with masala.",veg,35
+Aloo Paratha,"wheat flour,potato","onion,spices,ghee,salt","Stuff, roll, roast.",veg,30
+Paneer Bhurji,"paneer","onion,tomato,spices,oil,salt","Crumble paneer; saute.",veg,15
+Paneer Tikka,"paneer,curd","bell pepper,onion,spices,oil","Marinate and grill.",veg,20
+Palak Paneer,"spinach,paneer","onion,tomato,spices,oil,salt","Cook spinach puree; add paneer.",veg,30
+Shahi Paneer,"paneer,cream,onion,tomato","butter,spices,salt","Cook rich gravy.",veg,35
+Paneer Butter Masala,"paneer,butter,tomato","cream,spices,salt","Cook creamy gravy.",veg,35
+Dal Tadka,"lentils","onion,tomato,garlic,ghee,spices,salt","Boil dal; temper tadka.",veg,35
+Rajma Chawal,"kidney beans,rice","onion,tomato,spices,oil,salt","Cook rajma; serve with rice.",veg,45
+Khichdi,"rice,moong dal","spices,ghee,salt","Pressure cook rice and dal.",veg,20
+Plain Dal,"lentils","salt,ghee","Boil lentils and season.",veg,20
+Veg Pulao,"rice,peas,carrot","onion,spices,ghee,salt","Cook rice with vegetables.",veg,30
+Lemon Rice,"rice,lemon juice","peanuts,curry leaves,oil,salt","Mix rice with tempering.",veg,15
+Vegetable Biryani,"rice,mixed vegetables","onion,tomato,spices,ghee,salt","Layer and cook with spices.",veg,40
+Egg Fried Rice,"egg,rice","soy sauce,onion,carrot,oil,salt","Scramble eggs; mix.",veg-egg,15
+Chicken Biryani,"chicken,rice","onion,tomato,spices,oil","Layer and cook.",non-veg,60
+Egg Biryani,"egg,rice","onion,tomato,spices,oil","Layer rice and eggs.",veg-egg,40
+Fish Curry,"fish,onion,tomato","garlic,ginger,spices,oil,salt","Cook fish with masala.",non-veg,35
+Chicken Curry,"chicken,onion,tomato","garlic,ginger,spices,oil,salt","Saute and simmer.",non-veg,40
+Butter Chicken,"chicken,butter,cream","tomato,spices,oil,salt","Cook chicken; add sauce.",non-veg,40
+Grilled Chicken,"chicken","spices,oil,salt","Marinate and grill.",non-veg,25
+Boiled Chicken,"chicken","","Boil until tender.",non-veg,20
+Veg Sandwich,"bread,cheese","butter,tomato,onion,cucumber","Layer and grill.",veg,10
+Veg Burger,"bun,potato,peas","bread crumbs,spices,oil,salt","Make patty; assemble burger.",veg,25
+Club Sandwich,"bread,egg,cheese","tomato,onion,lettuce,mayonnaise","Assemble layers.",veg-egg,15
+Grilled Cheese Sandwich,"bread,cheese","butter","Grill sandwich until golden.",veg,8
+French Toast,"bread,egg","milk,sugar,butter","Dip in egg mix; fry.",veg-egg,10
+Methi Thepla,"wheat flour,fenugreek","spices,yogurt,oil,salt","Knead and roast.",veg,25
+Dhokla,"besan,curd","lemon,eno,salt","Steam batter.",veg,20
+Khandvi,"besan,buttermilk","ginger,spices,oil,salt","Cook and roll sheets.",veg,25
+Puran Poli,"chana dal,jaggery,wheat flour","ghee,salt","Stuff sweet dal mix.",veg,40
+Rava Kesari,"semolina,sugar,ghee","cardamom,nuts","Cook semolina in sugar syrup.",veg,20
+Coconut Barfi,"coconut,milk","sugar,cardamom","Cook mixture until thick.",veg,20
+Kheer,"rice,milk","sugar,cardamom","Boil rice in milk.",veg,30
+Payasam,"rice,milk,jaggery","cardamom,nuts","Boil rice in milk and jaggery.",veg,30
+Halwa,"semolina,ghee,sugar","cardamom,nuts","Roast and cook in sugar syrup.",veg,25
+Pancakes,"flour,milk,egg","sugar,butter,baking powder","Mix batter and cook.",veg-egg,15
+Oats Porridge,"oats,milk","sugar,honey","Boil oats in milk.",veg,10
+Cornflakes Bowl,"cornflakes,milk","sugar,banana","Serve chilled.",veg,3
+Thukpa,"noodles,chicken","onion,garlic,carrot,cabbage,broth","Boil noodles in soup base.",non-veg,30
+Veg Thukpa,"noodles,carrot,cabbage","onion,garlic,spices,broth","Boil noodles in veg soup.",veg,30
+Momos (Chicken),"chicken,flour","onion,garlic,spices,oil","Steam stuffed dough.",non-veg,30
+Veg Momos,"flour,cabbage","carrot,onion,garlic,spices,oil","Steam stuffed dough.",veg,30
+Fried Momos,"flour,cabbage","onion,spices,oil","Deep fry stuffed dough.",veg,20
+Veg Hakka Noodles,"noodles,carrot,cabbage","onion,soy sauce,oil,salt","Stir fry noodles.",veg,20
+Mushroom Curry,"mushroom,onion,tomato","spices,oil,salt","Cook mushrooms in gravy.",veg,25
+Veg Kofta,"potato,carrot,cabbage","flour,spices,oil,salt","Make balls; fry and serve.",veg,40
+Malai Kofta,"paneer,potato,cream","onion,tomato,spices,salt","Fry koftas; make gravy.",veg,45
+Sabudana Khichdi,"sago,peanut,potato","spices,salt,oil","Soak sago; stir fry.",veg,20
+Misal Pav,"sprouts,spices,bread","onion,tomato,lemon","Cook curry; serve with pav.",veg,30
+Vada Pav,"potato,bread","garlic,spices,oil,salt","Fry vada; assemble in pav.",veg,20

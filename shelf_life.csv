@@ -1,0 +1,206 @@
+item,base_shelf_life_days
+milk,5
+yogurt,10
+curd,10
+paneer,7
+cheese,14
+butter,30
+ghee,180
+cream,7
+tofu,7
+soy milk,7
+almond milk,7
+ice cream,60
+flavored milk,7
+condensed milk,30
+buttermilk,7
+lassi,7
+chocolate milk,7
+whipped cream,5
+milk powder,365
+evaporated milk,120
+egg,21
+egg whites,7
+egg yolk,3
+chicken,2
+fish,2
+mutton,3
+prawns,2
+crab,2
+frozen chicken,90
+frozen fish,90
+frozen prawns,120
+beef,3
+pork,3
+ham,7
+sausages,7
+bacon,7
+meatballs,5
+frozen meatballs,120
+apple,30
+banana,5
+orange,20
+mango,5
+grapes,10
+pineapple,7
+papaya,5
+watermelon,5
+pomegranate,25
+guava,7
+pear,10
+peach,10
+plum,10
+cherry,7
+lychee,5
+kiwi,7
+strawberry,4
+blueberry,5
+blackberry,5
+avocado,5
+dates (fresh),7
+dates (dry),180
+figs (fresh),7
+figs (dry),240
+coconut (whole),60
+coconut (grated),5
+lemon,20
+lime,20
+carrot,14
+onion,30
+garlic,60
+potato,30
+tomato,7
+spinach,5
+cabbage,10
+cauliflower,10
+broccoli,7
+okra,7
+brinjal,7
+cucumber,7
+capsicum,10
+peas,7
+beans,7
+bitter gourd,7
+bottle gourd,7
+ridge gourd,7
+pumpkin,30
+zucchini,10
+beetroot,20
+radish,10
+lettuce,5
+celery,7
+spring onion,7
+mint leaves,4
+coriander leaves,4
+curry leaves,4
+basil leaves,3
+fenugreek leaves,3
+dill leaves,3
+green chili,7
+mushroom,3
+sweet corn,7
+sprouts,2
+bean sprouts,2
+cooked rice (leftover),2
+cooked dal (leftover),2
+cooked vegetables (leftover),2
+salad (mixed),2
+cut fruit (open),2
+fruit juice (fresh),2
+open soda bottle,2
+open yogurt cup,3
+fresh cream dessert,3
+bakery cake (cream),3
+pastry,2
+bread,5
+bun,5
+croissant,3
+muffin,4
+idli,2
+dosa batter,3
+upma (cooked),2
+poha (cooked),2
+samosa,2
+cutlet,2
+paneer gravy (cooked),2
+chicken curry (cooked),2
+fish curry (cooked),2
+dal tadka (cooked),2
+fried rice (cooked),2
+roti,2
+paratha,3
+naan,2
+sandwich,2
+burger,2
+pizza,2
+french fries (cooked),1
+chowmein (cooked),2
+soups (fresh),2
+milkshake,2
+fruit smoothie,2
+pancake (cooked),1
+omelette (cooked),1
+scrambled eggs (cooked),1
+boiled egg (peeled),3
+salad dressing (homemade),3
+open pickle jar,30
+open jam jar,30
+open ketchup bottle,60
+open sauce bottle,60
+tea leaves,365
+coffee powder,365
+spices (whole),730
+spices (powdered),365
+salt,1095
+sugar,730
+oil,365
+olive oil,540
+vinegar,730
+rice (uncooked),365
+lentils (uncooked),365
+wheat flour,90
+maida,180
+semolina,180
+besan,180
+ragi flour,180
+oats,365
+pasta (uncooked),365
+noodles (uncooked),180
+macaroni,365
+bread crumbs,60
+corn flour,180
+baking soda,365
+baking powder,180
+nuts,180
+almonds,180
+cashew,180
+pistachio,180
+walnut,120
+peanuts,180
+raisins,240
+dry fruits mix,240
+snack mix,60
+chips,60
+namkeen,60
+biscuits,90
+cookies,90
+cake (dry),7
+jam,180
+pickle,365
+sauce,180
+mayonnaise,90
+mustard,180
+soy sauce,365
+ketchup,180
+honey,730
+instant noodles,240
+ready meal (sealed),180
+frozen paratha,90
+frozen paneer,120
+frozen peas,180
+frozen vegetables,120
+frozen dessert,90
+instant soup mix,365
+protein powder,365
+energy bar,180
+trail mix,240
